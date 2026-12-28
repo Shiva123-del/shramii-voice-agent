@@ -1,0 +1,96 @@
+
+--- Visit 1: Asha (09-11) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Asha: 1
+Agent: Thank you, your visit is confirmed.
+Agent: Tell me the problem, a landmark and a time you prefer.
+Asha: AC not cooling, near Shiv Mandir
+=> Customer confirmed, booked 09-11
+
+--- Visit 2: Ravi (09-11) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Ravi: 2
+Agent: Your visit is cancelled.
+=> Cancelled by customer, slot is free for the waiting list
+
+--- Visit 3: Meena (09-11) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Meena: 1
+Agent: Thank you, your visit is confirmed.
+Agent: Tell me the problem, a landmark and a time you prefer.
+Meena: AC not cooling, near Shiv Mandir
+=> Customer confirmed, booked 09-11
+
+--- Visit 4: John (11-13) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+John: 2
+Agent: Your visit is cancelled.
+=> Cancelled by customer, slot is free for the waiting list
+
+--- Visit 5: Sara (11-13) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Sara: (no answer)
+Agent: No answer. A person will follow up.
+[Sent to human: review] Did not answer the call
+=> Human: Did not answer the call (slot 11-13 held)
+
+--- Visit 6: Imran (11-13) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Imran: 3
+Agent: Sure, let us find another time.
+Agent: Tell me the problem, a landmark and a time you prefer.
+Imran: Washing machine leaking, opposite City Hospital, 4 pm
+=> Customer asked for 16-18, booked 16-18
+
+--- Visit 7: Kavya (14-16) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Kavya: 1
+Agent: Thank you, your visit is confirmed.
+Agent: Tell me the problem, a landmark and a time you prefer.
+Kavya: AC not cooling, near Shiv Mandir
+=> Customer confirmed, booked 14-16
+
+--- Visit 8: Deepak (14-16) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Deepak: 2
+Agent: Your visit is cancelled.
+=> Cancelled by customer, slot is free for the waiting list
+
+--- Visit 9: Pooja (16-18) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Pooja: 1
+Agent: Thank you, your visit is confirmed.
+Agent: Tell me the problem, a landmark and a time you prefer.
+Pooja: How much will the repair cost?
+Agent: I do not know that. A person will call you.
+[Sent to human: review] Question not in FAQ: How much will the repair cost?
+=> Human: Question not in FAQ: How much will the repair cost? (slot 16-18 held)
+
+--- Visit 10: Vikram (16-18) ---
+Agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+Vikram: 1
+Agent: Thank you, your visit is confirmed.
+Agent: Tell me the problem, a landmark and a time you prefer.
+Vikram: There is a burning smell from the appliance
+Agent: Please switch off the appliance and stay away. A person will call you now.
+[Sent to human: URGENT] URGENT safety risk reported
+=> Human: URGENT safety risk reported (slot 16-18 held)
+
+Filled from waiting list: [('Nisha', '09-11'), ('Arjun', '11-13'), ('Farah', '14-16')]
+
+TOMORROW'S SCHEDULE
+  Amit   09-11  Asha    confirmed Customer confirmed
+  Amit   11-13  Sara    held      Held for human review: Did not answer the call
+  Amit   14-16  Kavya   confirmed Customer confirmed
+  Amit   16-18  Imran   confirmed Customer asked for 16-18
+  Rekha  09-11  Nisha   offered   Filled a free slot from the waiting list (in waiting order); confirm by phone
+  Rekha  16-18  Vikram  held      Held for human review: URGENT safety risk reported
+  Sunil  09-11  Meena   confirmed Customer confirmed
+  Sunil  11-13  Arjun   offered   Filled a free slot from the waiting list (in waiting order); confirm by phone
+  Sunil  14-16  Farah   offered   Filled a free slot from the waiting list (in waiting order); confirm by phone
+  Sunil  16-18  Pooja   held      Held for human review: Question not in FAQ: How much will the repair cost?
+
+===== MONGODB =====
+{'visit_id': 10, 'name': 'Vikram', 'status': 'needs_human', 'reason': 'Human: URGENT safety risk reported (slot 16-18 held)', 'to_human': True, 'urgent': True}
+{'visit_id': 5, 'name': 'Sara', 'status': 'needs_human', 'reason': 'Human: Did not answer the call (slot 11-13 held)', 'to_human': True, 'urgent': False}
+{'visit_id': 9, 'name': 'Pooja', 'status': 'needs_human', 'reason': 'Human: Question not in FAQ: How much will the repair cost? (slot 16-18 held)', 'to_human': True, 'urgent': False}

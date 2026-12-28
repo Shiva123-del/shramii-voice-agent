@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.venv/
+last_run.txt
+push.sh
+test_output.txt

@@ -1,0 +1,10 @@
+{"input": "AC is not cooling, house is near Shiv Mandir, come at 10 am", "output": {"problem": "AC not cooling", "landmark": "near Shiv Mandir", "slot": "09-11", "urgent": false, "unclear": false}}
+{"input": "Fridge thanda nahi kar raha, SBI bank ke peeche, subah 11 baje aana", "output": {"problem": "Fridge not cooling", "landmark": "behind SBI bank", "slot": "11-13", "urgent": false, "unclear": false}}
+{"input": "Washing machine is leaking water. Opposite City Hospital. 2 pm is fine", "output": {"problem": "Washing machine leaking", "landmark": "opposite City Hospital", "slot": "14-16", "urgent": false, "unclear": false}}
+{"input": "Geyser se jalne ki smell aa rahi hai, Metro gate 2 ke paas", "output": {"problem": "Burning smell from geyser", "landmark": "near Metro gate 2", "slot": null, "urgent": true, "unclear": false}}
+{"input": "Come sometime after lunch, maybe", "output": {"problem": null, "landmark": null, "slot": null, "urgent": false, "unclear": true}}
+{"input": "Microwave band ho gaya hai, DAV school ke saamne, shaam 4 baje", "output": {"problem": "Microwave not working", "landmark": "opposite DAV school", "slot": "16-18", "urgent": false, "unclear": false}}
+{"input": "TV has no picture, next to Big Bazaar, between 9 and 11", "output": {"problem": "TV no picture", "landmark": "next to Big Bazaar", "slot": "09-11", "urgent": false, "unclear": false}}
+{"input": "Cooler ka motor kharab hai, park ke paas, kabhi bhi dekh lenge", "output": {"problem": "Cooler motor fault", "landmark": "near park", "slot": null, "urgent": false, "unclear": true}}
+{"input": "Chimney is making noise, behind petrol pump, 12 noon", "output": {"problem": "Chimney noise", "landmark": "behind petrol pump", "slot": "11-13", "urgent": false, "unclear": false}}
+{"input": "RO se paani nahi aa raha, Gurudwara ke paas, dopahar 3 baje", "output": {"problem": "RO not giving water", "landmark": "near Gurudwara", "slot": "14-16", "urgent": false, "unclear": false}}

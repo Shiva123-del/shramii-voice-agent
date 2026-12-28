@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-groq
+langchain-openai
+psycopg[binary]
+pymongo
+rank-bm25
+python-dotenv
+pytest
+mongomock
